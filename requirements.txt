@@ -1,0 +1,4 @@
+pandas
+optuna
+scikit-learn
+smiles_encoder
